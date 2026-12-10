@@ -1,0 +1,30 @@
+# Maven build output
+**/target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+# Eclipse / VS Code
+.classpath
+.project
+.settings/
+.vscode/
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
+
+# Environment & Secrets
+.env
+*.pem
+*.key
+*.p12
+*.jks
